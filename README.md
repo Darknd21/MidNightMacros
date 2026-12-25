@@ -3,7 +3,13 @@
 2. Join Our Discord for larger Update Log and MORE!
 3. MORE COMING SOON
 ---
-## AAC Updates (`V1.2 - Additions and Fixes`)
+## AAC Updates 
+(`V1.3)
+* Fixed Hold Click Functionality
+* Added Keep Current Toggle when Current is selected for cursor position
+* Added Presets (A Preset Saves Set Values For Click Interval, Options, Cursor Position, and Delays)
+  
+(`V1.2 - Additions and Fixes`)
 * `Added Scroll Clicking`
 * `Hold Click >> Click Type: Here you can find both hold and scroll`
 * `Added Delays Settings (also replaced multi click delay setting)`
