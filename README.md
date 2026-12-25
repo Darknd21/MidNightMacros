@@ -4,7 +4,7 @@
 3. MORE COMING SOON
 ---
 ## AAC Updates 
-(`V1.3)
+(`V1.3`)
 * Fixed Hold Click Functionality
 * Added Keep Current Toggle when Current is selected for cursor position
 * Added Presets (A Preset Saves Set Values For Click Interval, Options, Cursor Position, and Delays)
